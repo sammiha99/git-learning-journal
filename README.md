@@ -8,4 +8,4 @@ A repository where I document my journey learning Git and GitHub.
 - `data/progress.csv`: a tracker of topics and tasks
 
 ## About me
-B.Tech graduate in Computer Science and Business Systems, learning Git and GitHub from scratch.
+B.Tech graduate in Computer Science and Business Systems, learning Git and GitHub from scratch.Learning Git and GitHub to build a strong foundation for my career.
